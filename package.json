@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "@simplewebauthn/server": "11.0.0",
+    "hono": "4.6.14"
+  },
+  "description": "Yunedia Business — multi-tenant business platform foundation (Phase 1, milestone 1). Local development only; not deployed.",
+  "devDependencies": {
+    "@cloudflare/workers-types": "4.20241218.0",
+    "@simplewebauthn/types": "11.0.0",
+    "@types/node": "22.10.2",
+    "typescript": "5.7.2",
+    "vitest": "2.1.8",
+    "wrangler": "3.99.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "yunedia-business",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

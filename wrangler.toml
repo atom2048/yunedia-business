@@ -1,0 +1,21 @@
+# Yunedia Business — LOCAL DEVELOPMENT ONLY.
+# Do not deploy from this repository yet: no production resources
+# (D1 database, custom domain) have been created or approved.
+# See docs/business/BLOCKED.md for the release gates.
+name = "yunedia-business"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Placeholder binding for local development (wrangler dev / miniflare
+# creates a local D1). The database_id below is a dummy value and does
+# NOT refer to any real Cloudflare resource.
+[[d1_databases]]
+binding = "DB"
+database_name = "yunedia-business-local"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[vars]
+RP_ID = "localhost"
+RP_NAME = "Yunedia Business (local)"
+ORIGIN = "http://localhost:8787"
